@@ -14,7 +14,7 @@ spec:
         app: nginx
     spec:
       containers:
-      - name: nginx
-        image: nginx
+      - name: app
+        image: us-central1-docker.pkg.dev/project-7c9e70a5-5331-440c-8ed/microservices/my-app:v1
         ports:
         - containerPort: 80
